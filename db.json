@@ -1,0 +1,184 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@gmail.com",
+      "password": "98765",
+      "role": "Admin",
+      "status": "Active",
+      "name": "MAIN2"
+    },
+    {
+      "email": "a@gmail.com",
+      "password": "123",
+      "role": "Teacher",
+      "status": "Active",
+      "id": "VaDSUoifEv8"
+    },
+    {
+      "name": "teacher",
+      "email": "teacher@gmail.com",
+      "password": "1234567",
+      "phone": "9090909090",
+      "subject": "bca",
+      "role": "Teacher",
+      "status": "Active",
+      "id": "sr2UG8xhX-E"
+    },
+    {
+      "name": "teacher2",
+      "email": "teacher2@gmail.com",
+      "password": "123456",
+      "phone": "99999999999",
+      "subject": "BBA",
+      "role": "Teacher",
+      "status": "Active",
+      "id": "41Nt05sllxg"
+    }
+  ],
+  "teachers": [
+    {
+      "name": "teacher",
+      "email": "teacher@gmail.com",
+      "phone": "9090909090",
+      "subject": "bca",
+      "password": "1234567",
+      "role": "Teacher",
+      "status": "Active",
+      "id": "FYlUFIfDBEA"
+    },
+    {
+      "name": "teacher2",
+      "email": "teacher2@gmail.com",
+      "phone": "99999999999",
+      "subject": "BBA",
+      "password": "123456",
+      "role": "Teacher",
+      "status": "Active",
+      "id": "1GuJ8C5Ihuc"
+    }
+  ],
+  "students": [
+    {
+      "name": "surya3",
+      "email": "surya3@gmail.com",
+      "phone": "9999999999",
+      "gender": "Male",
+      "course": "BCA",
+      "status": "Active",
+      "id": "K1dLplO7KoE",
+      "age": "21",
+      "address": "abc house kochi"
+    },
+    {
+      "name": "surya5",
+      "email": "surya5@gmail.com",
+      "phone": "9999999999",
+      "gender": "Male",
+      "course": "BCA",
+      "status": "Active",
+      "id": "T0lsmHTJDD8"
+    },
+    {
+      "name": "reihna",
+      "email": "reihan@gmail.com",
+      "phone": "999999999",
+      "gender": "Male",
+      "course": "BCA",
+      "status": "Active",
+      "id": "AW69mUW7oAM"
+    },
+    {
+      "name": "student1",
+      "email": "student2@gmail.com",
+      "phone": "9090909090",
+      "gender": "Male",
+      "age": "18",
+      "address": "abc house kochi",
+      "course": "BCA",
+      "status": "Active",
+      "id": "jwXNkSA33e4"
+    },
+    {
+      "name": "student3",
+      "email": "student2@gmail.com",
+      "phone": "9090909090",
+      "gender": "Male",
+      "age": "18",
+      "address": "abc ernakulam",
+      "course": "BCA",
+      "status": "Active",
+      "id": "BqVyQlzQ9z8"
+    },
+    {
+      "name": "student4",
+      "email": "student3@gmail.com",
+      "phone": "9090909090",
+      "gender": "Male",
+      "age": "18",
+      "address": "abc kolam",
+      "course": "BCA",
+      "status": "Active",
+      "id": "KJOnAsP6kcc"
+    },
+    {
+      "name": "surya7",
+      "email": "surya@gmail.com",
+      "phone": "9898989898",
+      "gender": "Male",
+      "course": "BBA",
+      "id": "URmSLsOydZ4"
+    },
+    {
+      "name": "surya8",
+      "email": "surya@gmail.com",
+      "phone": "9898989898",
+      "gender": "Male",
+      "course": "BBA",
+      "id": "i-betlUFSk4"
+    },
+    {
+      "name": "surya7",
+      "email": "surya@gmail.com",
+      "phone": "9898989898",
+      "gender": "Male",
+      "course": "BCA",
+      "id": "lkRUEktHD6o"
+    },
+    {
+      "name": "surya45",
+      "email": "surya@gmail.com",
+      "phone": "9898989898",
+      "gender": "Male",
+      "course": "BBA",
+      "id": "GKT5CaKp_Po"
+    },
+    {
+      "name": "surya56",
+      "email": "surya@gmail.com",
+      "phone": "9898989898",
+      "gender": "Male",
+      "course": "BBA",
+      "id": "qaNMLcM6R5A"
+    }
+  ],
+  "courses": [
+    {
+      "name": "BCA",
+      "id": "Dvq9LuCgW9s"
+    },
+    {
+      "name": "BBA",
+      "id": "FyDkSgH9fuo"
+    },
+    {
+      "name": "B com",
+      "id": "YX9DSU70Ajw"
+    },
+    {
+      "name": "Btech",
+      "id": "UeJJ0jheGII"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
